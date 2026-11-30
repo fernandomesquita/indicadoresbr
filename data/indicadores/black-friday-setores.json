@@ -1,0 +1,122 @@
+{
+  "id": "black-friday-setores",
+  "categoria": "consumo",
+  "ordem": 31,
+  "visivel": true,
+  "titulo": "Que tipo de comércio vende mais na Black Friday",
+  "subtitulo": "Variação do faturamento na sexta-feira da Black Friday de 2025 sobre a de 2024, por setor do varejo, em %",
+  "tipo": "barras",
+  "x": "Setor",
+  "series": [
+    "2025 (%)"
+  ],
+  "rotulo": "",
+  "tendencia": false,
+  "barra": "",
+  "destaque": [
+    "Varejo total"
+  ],
+  "faixasGoverno": false,
+  "prefixo": "",
+  "sufixo": "%",
+  "casas": 1,
+  "ultimo": "Black Friday de 2025",
+  "fonte": {
+    "nome": "Cielo, Índice Cielo do Varejo Ampliado (ICVA)",
+    "url": "https://www.cielo.com.br/docs/inteligencia-de-dados/2025/Black_Friday_2025.pdf"
+  },
+  "fontes": [
+    {
+      "nome": "Cielo, Análise da Black Friday 2025, ICVA (29/11/2025)",
+      "url": "https://www.cielo.com.br/docs/inteligencia-de-dados/2025/Black_Friday_2025.pdf",
+      "o_que_sustenta": "Variação por setor e por grande grupo (serviços, bens não duráveis, bens duráveis e semiduráveis) em 28/11/2025 sobre 29/11/2024, em faturamento nominal."
+    },
+    {
+      "nome": "Cielo, Black Friday 2024 cresce 16,1% em meio a pagamento de 13º salário",
+      "url": "https://blog.cielo.com.br/indice-icva/black-friday-2024/",
+      "o_que_sustenta": "Setores divulgados em 2024 (29/11/2024 sobre 24/11/2023)."
+    },
+    {
+      "nome": "Mercado&Consumo, reportagem de 29/11/2023 com o ICVA da sexta-feira",
+      "url": "https://mercadoeconsumo.com.br/29/11/2023/black-friday/black-friday-2023-cresce-21-impulsionada-pelo-e-commerce/",
+      "o_que_sustenta": "Setores divulgados em 2023 (24/11/2023 sobre 25/11/2022)."
+    },
+    {
+      "nome": "Cielo, Varejo cresce 6,9% na Black Friday, segundo a Cielo (2022)",
+      "url": "https://blog.cielo.com.br/imprensa/varejo-cresce-69-na-black-friday-segundo-a-cielo/",
+      "o_que_sustenta": "Setores divulgados em 2022 e a explicação da empresa sobre a Copa do Mundo."
+    }
+  ],
+  "como_ler": "Cada barra é quanto o faturamento de um setor do varejo na sexta-feira da Black Friday de 2025 (28/11) cresceu ou caiu em relação à sexta-feira da edição de 2024 (29/11), em valores da época, sem descontar a inflação. A barra em destaque é o varejo total. A tabela traz também as edições de 2022, 2023 e 2024; a Cielo só divulgou alguns setores em cada ano, e as células sem dado aparecem como s/d. Os nomes mudaram um pouco entre as divulgações: em 2022 e em 2024 a Cielo fala em Vestuário, em 2024 em Alimentação e em 2023 em Móveis e Depto; a tabela usa os nomes de 2025, abreviados (Supermercados inclui os hipermercados; Móveis, eletro e departamento reúne móveis, eletrodomésticos e lojas de departamento). Em cosméticos, a Cielo registra -0,0% em 2025, uma queda menor que 0,05%.",
+  "contexto": [
+    "A Cielo divide o varejo em setores pelo tipo de estabelecimento que vende: supermercado, farmácia, loja de roupa, agência de viagem, bar e restaurante. O percentual compara o faturamento do setor na sexta-feira da Black Friday com o da sexta-feira da edição anterior e vem do Índice Cielo do Varejo Ampliado (ICVA).",
+    "Em 2025, só dois setores cresceram: turismo e transporte (18,6%) e drogarias e farmácias (6,1%). Móveis, eletrodomésticos e lojas de departamento, o setor dos produtos mais associados à data, caiu 5,3%. No agrupamento da Cielo, os serviços cresceram 10,8%, os bens não duráveis ficaram em 0,2% e os bens duráveis e semiduráveis caíram 3,2%. Só no comércio eletrônico, os três grupos cresceram: 19,4%, 10,6% e 6,2%.",
+    "A edição de 2024 teve a maior alta da tabela, a de supermercados (26,2%), e a maior alta do varejo total (16,1%). A Black Friday daquele ano caiu no último dia útil do mês, e a Cielo atribuiu parte do resultado ao pagamento da primeira parcela do 13º salário no mesmo dia. Móveis, eletrodomésticos e lojas de departamento caíram em duas das quatro edições, 2022 e 2025. Em 2022, a empresa associou a queda à compra antecipada de televisores para a Copa do Mundo."
+  ],
+  "glossario": [
+    {
+      "termo": "ICVA",
+      "definicao": "Índice Cielo do Varejo Ampliado: mede a variação do faturamento do varejo com base nas vendas dos lojistas atendidos pela Cielo."
+    },
+    {
+      "termo": "Bens duráveis e semiduráveis",
+      "definicao": "Produtos que duram anos ou meses, como eletrodomésticos, móveis, roupas e calçados."
+    },
+    {
+      "termo": "Bens não duráveis",
+      "definicao": "Produtos de consumo rápido, como alimentos, remédios e combustível."
+    }
+  ],
+  "atualizacao": {
+    "periodicidade": "Anual (Cielo, nos dias seguintes à Black Friday)",
+    "onde_buscar": "https://blog.cielo.com.br/indice-icva/ e https://www.cielo.com.br/docs/inteligencia-de-dados/ (arquivo Black_Friday_<ano>.pdf na pasta do ano)",
+    "proxima": "Sexta-feira de 2026 (27/11/2026 sobre 28/11/2025), ainda sem data de divulgação",
+    "ultima_conferencia": "2026-11-30"
+  },
+  "colunas": [
+    "Setor",
+    "2022 (%)",
+    "2023 (%)",
+    "2024 (%)",
+    "2025 (%)"
+  ],
+  "checagem": [
+    {
+      "valor_no_portal": "2025: turismo e transporte 18,6%; drogarias 6,1%; cosméticos 0,0%; supermercados -0,1%; bares e restaurantes -2,7%; recreação e lazer -3,7%; vestuário e artigos esportivos -3,8%; móveis, eletro e departamento -5,3%; alimentício especializado -5,5%; demais -0,3%",
+      "valor_na_fonte": "Análise da Black Friday 2025, página 5: iguais (cosméticos aparece como -0,0%)",
+      "fonte": "https://www.cielo.com.br/docs/inteligencia-de-dados/2025/Black_Friday_2025.pdf",
+      "ok": true
+    },
+    {
+      "valor_no_portal": "2024: supermercados 26,2%; drogarias 21,7%; vestuário 18,2%; alimentação 17,0%; móveis, eletro e departamento 7,9%",
+      "valor_na_fonte": "Blog da Cielo: iguais",
+      "fonte": "https://blog.cielo.com.br/indice-icva/black-friday-2024/",
+      "ok": true
+    },
+    {
+      "valor_no_portal": "2022: drogarias 25,9%; turismo e transporte 25,1%; cosméticos 22,2%; bares e restaurantes 18,6%; vestuário 11,8%; supermercados 11,7%; alimentício especializado 10,3%; móveis, eletro e departamento -3,6%",
+      "valor_na_fonte": "Sala de imprensa da Cielo: iguais",
+      "fonte": "https://blog.cielo.com.br/imprensa/varejo-cresce-69-na-black-friday-segundo-a-cielo/",
+      "ok": true
+    },
+    {
+      "valor_no_portal": "2023: cosméticos 18,8%; turismo e transporte 15,2%; móveis e departamento 11,0%",
+      "valor_na_fonte": "Mercado&Consumo, que reproduz a divulgação da Cielo sobre a sexta-feira: iguais",
+      "fonte": "https://mercadoeconsumo.com.br/29/11/2023/black-friday/black-friday-2023-cresce-21-impulsionada-pelo-e-commerce/",
+      "ok": true
+    }
+  ],
+  "linhas": [
+    ["Varejo total", 6.9, 2.1, 16.1, 1.9],
+    ["Turismo e transporte", 25.1, 15.2, null, 18.6],
+    ["Drogarias e farmácias", 25.9, null, 21.7, 6.1],
+    ["Cosméticos e higiene", 22.2, 18.8, null, 0.0],
+    ["Supermercados", 11.7, null, 26.2, -0.1],
+    ["Bares e restaurantes", 18.6, null, 17.0, -2.7],
+    ["Recreação e lazer", null, null, null, -3.7],
+    ["Vestuário e esporte", 11.8, null, 18.2, -3.8],
+    ["Móveis, eletro e departamento", -3.6, 11.0, 7.9, -5.3],
+    ["Alimentício especializado", 10.3, null, null, -5.5],
+    ["Demais setores", null, null, null, -0.3]
+  ]
+}

@@ -1,6 +1,6 @@
 # Catálogo de fontes
 
-Gerado por `scripts/build.py` em 2026-11-10. Não edite à mão: mude o indicador em `data/indicadores/` e rode o build.
+Gerado por `scripts/build.py` em 2026-11-30. Não edite à mão: mude o indicador em `data/indicadores/` e rode o build.
 
 ## Economia
 
@@ -63,6 +63,10 @@ Gerado por `scripts/build.py` em 2026-11-10. Não edite à mão: mude o indicado
 | `alcool-consumo-abusivo`: Consumo abusivo de bebida alcoólica nas capitais | [Ministério da Saúde, Vigitel](https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/vigitel/vigitel-brasil-2006-2024.pdf) | Anual (Ministério da Saúde) | https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/vigitel/ | Vigitel com dados de 2025 | 2026-11-08 |
 | `alcool-faixa-renda`: Consumo de bebida alcoólica por faixa de renda | [IBGE, Pesquisa Nacional de Saúde (PNS)](https://www.ibge.gov.br/estatisticas/sociais/saude/9160-pesquisa-nacional-de-saude.html) | A cada seis anos (IBGE) | https://www.ibge.gov.br/estatisticas/sociais/saude/9160-pesquisa-nacional-de-saude.html | Próxima edição da PNS | 2026-11-08 |
 | `alcool-compra-faixa-renda`: Compra de bebida alcoólica por faixa de renda | [IBGE, POF 2017-2018](https://biblioteca.ibge.gov.br/visualizacao/livros/liv101704.pdf) | A cada edição da POF | https://ftp.ibge.gov.br/Orcamentos_Familiares/ | Próxima edição da POF | 2026-11-08 |
+| `black-friday-ecommerce`: Black Friday no comércio eletrônico | [Neotrust (Confi), balanços da Black Friday](https://confi.com.vc/neotrust/indicadores/black-friday) | Anual (Neotrust, nos dias seguintes à Black Friday) | https://confi.com.vc/neotrust/indicadores/black-friday e as reportagens do E-Commerce Brasil sobre os balanços da Neotrust (https://www.ecommercebrasil.com.br/noticias) | Total de quinta a domingo de 2026, nos primeiros dias de dezembro de 2026 | 2026-11-30 |
+| `black-friday-varejo`: Black Friday nas lojas físicas e na internet | [Cielo, Índice Cielo do Varejo Ampliado (ICVA)](https://www.cielo.com.br/docs/inteligencia-de-dados/2025/Black_Friday_2025.pdf) | Anual (Cielo, nos dias seguintes à Black Friday) | https://blog.cielo.com.br/indice-icva/ e https://www.cielo.com.br/docs/inteligencia-de-dados/ (arquivo Black_Friday_<ano>.pdf na pasta do ano) | Sexta-feira de 2026 (27/11/2026 sobre 28/11/2025), ainda sem data de divulgação | 2026-11-30 |
+| `black-friday-setores`: Que tipo de comércio vende mais na Black Friday | [Cielo, Índice Cielo do Varejo Ampliado (ICVA)](https://www.cielo.com.br/docs/inteligencia-de-dados/2025/Black_Friday_2025.pdf) | Anual (Cielo, nos dias seguintes à Black Friday) | https://blog.cielo.com.br/indice-icva/ e https://www.cielo.com.br/docs/inteligencia-de-dados/ (arquivo Black_Friday_<ano>.pdf na pasta do ano) | Sexta-feira de 2026 (27/11/2026 sobre 28/11/2025), ainda sem data de divulgação | 2026-11-30 |
+| `black-friday-pix`: O Pix no dia da Black Friday | [Banco Central do Brasil, estatísticas do Sistema de Pagamentos Instantâneos (SPI)](https://www.bcb.gov.br/estabilidadefinanceira/estatisticasspi) | Diária (Banco Central); o indicador é atualizado a cada Black Friday | https://olinda.bcb.gov.br/olinda/servico/SPI/versao/v1/odata/PixLiquidadosAtual?$format=json&$orderby=Data%20desc&$top=40 | Black Friday de 2027 (26/11/2027) | 2026-11-30 |
 
 ## Políticas públicas
 

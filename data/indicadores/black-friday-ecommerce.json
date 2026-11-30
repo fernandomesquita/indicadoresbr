@@ -1,0 +1,156 @@
+{
+  "id": "black-friday-ecommerce",
+  "categoria": "consumo",
+  "ordem": 29,
+  "visivel": true,
+  "titulo": "Black Friday no comércio eletrônico",
+  "subtitulo": "Variação do faturamento das lojas virtuais na sexta-feira da Black Friday sobre a sexta do ano anterior, em %, de 2022 a 2026",
+  "tipo": "colunas",
+  "x": "Ano",
+  "series": [
+    "Variação anual (%)"
+  ],
+  "rotulo": "",
+  "tendencia": false,
+  "barra": "",
+  "destaque": [],
+  "faixasGoverno": false,
+  "prefixo": "",
+  "sufixo": "%",
+  "casas": 1,
+  "fonte": {
+    "nome": "Neotrust (Confi), balanços da Black Friday",
+    "url": "https://confi.com.vc/neotrust/indicadores/black-friday"
+  },
+  "fontes": [
+    {
+      "nome": "Neotrust Confi, Fechamento Black Friday 2024 (apresentação)",
+      "url": "https://hs-20108050.f.hubspotemail.net/hubfs/20108050/Neotrust%20Confi_Fechamento%20Black%20Friday%202024.pdf",
+      "o_que_sustenta": "Série da sexta-feira e dos quatro dias de 2021 a 2024, fatia dos quatro dias no faturamento de novembro e divisão por meio de pagamento em 2023 e 2024."
+    },
+    {
+      "nome": "Confi/Neotrust, indicador Black Friday (apurado em 1º/12/2025)",
+      "url": "https://confi.com.vc/neotrust/indicadores/black-friday",
+      "o_que_sustenta": "Sexta-feira de 2025: R$ 4,76 bilhões, alta de 11,2%, 8,69 milhões de pedidos e tíquete de R$ 553,60. Método e cobertura da medição."
+    },
+    {
+      "nome": "E-Commerce Brasil, reportagem de 1º/12/2025 sobre o balanço da Neotrust",
+      "url": "https://www.ecommercebrasil.com.br/noticias/comercio-eletronico-fatura-r-476-bilhoes-na-black-friday-2025",
+      "o_que_sustenta": "Pedidos e tíquete médio da sexta-feira de 2024 (6,74 milhões e R$ 634,40), usados como base em 2025."
+    },
+    {
+      "nome": "Giro News, reportagem de 02/12/2025 sobre o balanço da Confi Neotrust",
+      "url": "https://gironews.com/varejo-digital/e-commerce-fatura-r-1019-bilhoes-na-black-friday/",
+      "o_que_sustenta": "Total de quinta a domingo de 2025: R$ 10,19 bilhões, alta de 7,8%."
+    },
+    {
+      "nome": "E-Commerce Brasil, reportagem de 28/11/2026 sobre o balanço da Neotrust",
+      "url": "https://www.ecommercebrasil.com.br/noticias/black-friday-movimenta-r-545-bilhoes-no-comercio-eletronico-brasileiro",
+      "o_que_sustenta": "Sexta-feira de 2026: R$ 5,45 bilhões, alta de 3%, 10,49 milhões de pedidos e tíquete de R$ 519,79; quinta e sexta somadas."
+    },
+    {
+      "nome": "CNN Brasil, reportagem de 28/11/2026 sobre o balanço da Confi/Neotrust",
+      "url": "https://www.cnnbrasil.com.br/economia/money/negocios/black-friday-tem-leve-alta-no-faturamento-e-soma-r-545-bi-diz-pesquisa/",
+      "o_que_sustenta": "Tíquete médio de 2025 citado no balanço de 2026 (R$ 549,83) e faturamento da quinta-feira de 2026."
+    },
+    {
+      "nome": "Gazeta Mercantil, reportagem de 30/11/2026 sobre o balanço da Neotrust",
+      "url": "https://gazetamercantil.com/black-friday-2026-faturamento-ecommerce-brasil",
+      "o_que_sustenta": "Sábado de 2026: R$ 1,86 bilhão, queda de 1,1%."
+    },
+    {
+      "nome": "E-Commerce Brasil, reportagem de 13/10/2026 sobre a projeção da Neotrust",
+      "url": "https://www.ecommercebrasil.com.br/noticias/e-commerce-deve-faturar-207-a-mais-na-black-friday-2026-projeta-neotrust",
+      "o_que_sustenta": "Base de 2025 usada em 2026 para os quatro dias: R$ 11,03 bilhões."
+    },
+    {
+      "nome": "Suno, reportagem de novembro de 2022",
+      "url": "https://www.suno.com.br/noticias/black-friday-alta-varejo-icva/amp/",
+      "o_que_sustenta": "Primeiro balanço da Neotrust em 2022: queda de 28%, para R$ 3,1 bilhões."
+    },
+    {
+      "nome": "IBGE, IPCA acumulado em 12 meses (série 13522 do Banco Central)",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=01/10/2026&dataFinal=31/10/2026",
+      "o_que_sustenta": "Inflação de 4,63% nos 12 meses até outubro de 2026."
+    },
+    {
+      "nome": "IBGE, Pesquisa Mensal de Comércio",
+      "url": "https://www.ibge.gov.br/estatisticas/economicas/comercio/9227-pesquisa-mensal-de-comercio.html",
+      "o_que_sustenta": "A medição oficial do comércio é mensal."
+    }
+  ],
+  "como_ler": "Cada coluna é quanto o faturamento das lojas virtuais na sexta-feira da Black Friday cresceu ou caiu em relação à sexta-feira da edição anterior, em valores da época, sem descontar a inflação. As taxas de 2024, 2025 e 2026 são as divulgadas pela Neotrust, empresa da Confi que mede as vendas pela internet. As de 2022 e 2023 são conta deste site sobre a série que a Neotrust publicou no fechamento de 2024 (R$ 5,13 bilhões em 2021, R$ 4,21 bilhões em 2022 e R$ 3,95 bilhões em 2023). A tabela traz, para a sexta-feira, o faturamento divulgado em cada fechamento, os pedidos e o tíquete médio, além do total dos quatro dias, de quinta a domingo. Cuidado com o valor em reais de 2026: a Neotrust reviu para cima a base de 2025 e ainda não republicou a série, de modo que os R$ 5,45 bilhões de 2026 e os R$ 4,76 bilhões de 2025 pertencem a bases diferentes. Entre esses dois anos, a comparação válida é a taxa de 3,0%.",
+  "contexto": [
+    "A Neotrust registra os pedidos concluídos em mais de 7 mil lojas virtuais, no varejo e na venda direta da indústria ao consumidor. Ficam fora a venda entre pessoas, os serviços, as viagens e as assinaturas. O IBGE mede o comércio por mês, e por isso o resultado do dia vem de empresas privadas. A base da Neotrust mudou em 2026: no fechamento de dezembro de 2025, os quatro dias de quinta a domingo somavam R$ 10,19 bilhões; em outubro de 2026, ao projetar a edição seguinte, a empresa passou a informar R$ 11,03 bilhões para os mesmos dias, e o tíquete médio da sexta de 2025 passou de R$ 553,60 para R$ 549,83. A empresa não explicou a revisão. Em 2022 houve mudança parecida: o primeiro balanço, divulgado no dia seguinte, apontava R$ 3,1 bilhões e queda de 28%, e a série publicada depois registra R$ 4,21 bilhões.",
+    "Na série da Neotrust, a sexta-feira de 2021 foi a maior até 2025: R$ 5,13 bilhões. O faturamento caiu 17,9% em 2022 e 6,2% em 2023, e voltou a crescer em 2024 (8,4%, para R$ 4,28 bilhões) e em 2025 (11,2%, para R$ 4,76 bilhões). Em 2026, a sexta-feira de 27/11 somou R$ 5,45 bilhões, 3,0% a mais que a de 2025, com 10,49 milhões de pedidos (alta de 10,5%) e tíquete médio de R$ 519,79 (queda de 5,5%). A inflação medida pelo IPCA foi de 4,63% nos 12 meses até outubro de 2026, taxa maior que a alta do faturamento.",
+    "As vendas se espalharam pelo mês. Na conta da Neotrust, os quatro dias de quinta a domingo responderam por 32,4% do faturamento de novembro em 2021 e por 24,6% em 2024. Em 2026, a quinta-feira, véspera da data, faturou R$ 2,94 bilhões (alta de 16,1%), e o sábado, R$ 1,86 bilhão (queda de 1,1%); o total dos quatro dias ainda não tinha sido divulgado em 30/11/2026. Sobre a forma de pagar, o cartão de crédito respondeu por 63,0% do faturamento dos quatro dias de 2024, o Pix por 25,5%, o boleto por 7,3% e outros meios por 4,2%. Em 2023, as fatias tinham sido de 61,1%, 24,1%, 10,7% e 4,0%."
+  ],
+  "glossario": [
+    {
+      "termo": "Black Friday",
+      "definicao": "Data de promoções do comércio na sexta-feira seguinte ao Dia de Ação de Graças dos Estados Unidos, a quarta quinta-feira de novembro."
+    },
+    {
+      "termo": "Tíquete médio",
+      "definicao": "Faturamento dividido pelo número de pedidos: o valor médio de cada compra."
+    },
+    {
+      "termo": "Valor nominal",
+      "definicao": "Valor em reais da época, sem descontar a inflação."
+    }
+  ],
+  "atualizacao": {
+    "periodicidade": "Anual (Neotrust, nos dias seguintes à Black Friday)",
+    "onde_buscar": "https://confi.com.vc/neotrust/indicadores/black-friday e as reportagens do E-Commerce Brasil sobre os balanços da Neotrust (https://www.ecommercebrasil.com.br/noticias)",
+    "proxima": "Total de quinta a domingo de 2026, nos primeiros dias de dezembro de 2026",
+    "ultima_conferencia": "2026-11-30"
+  },
+  "colunas": [
+    "Ano",
+    "Variação anual (%)",
+    "Faturamento divulgado (R$ bi)",
+    "Pedidos (milhões)",
+    "Tíquete médio (R$)",
+    "Quinta a domingo (R$ bi)"
+  ],
+  "checagem": [
+    {
+      "valor_no_portal": "Sexta-feira: R$ 5,13 bi (2021), R$ 4,21 bi (2022), R$ 3,95 bi (2023), R$ 4,28 bi (2024); quatro dias: R$ 9,91 bi, R$ 8,74 bi, R$ 8,48 bi e R$ 9,38 bi",
+      "valor_na_fonte": "Fechamento Black Friday 2024, páginas 8 e 9: iguais; variação de 2024 de 8,4% na sexta e 10,7% nos quatro dias",
+      "fonte": "https://hs-20108050.f.hubspotemail.net/hubfs/20108050/Neotrust%20Confi_Fechamento%20Black%20Friday%202024.pdf",
+      "ok": true
+    },
+    {
+      "valor_no_portal": "2025: R$ 4,76 bi, alta de 11,2%, 8,69 milhões de pedidos, tíquete de R$ 553,60",
+      "valor_na_fonte": "Página do indicador e arquivo black-friday.json da Confi/Neotrust: iguais",
+      "fonte": "https://confi.com.vc/neotrust/indicadores/black-friday",
+      "ok": true
+    },
+    {
+      "valor_no_portal": "2026: R$ 5,45 bi, alta de 3,0%, 10,49 milhões de pedidos, tíquete de R$ 519,79",
+      "valor_na_fonte": "E-Commerce Brasil, CNN Brasil e Gazeta Mercantil, com o balanço da Neotrust: iguais",
+      "fonte": "https://www.ecommercebrasil.com.br/noticias/black-friday-movimenta-r-545-bilhoes-no-comercio-eletronico-brasileiro",
+      "ok": true
+    },
+    {
+      "valor_no_portal": "Variações de 2022 (-17,9%) e 2023 (-6,2%)",
+      "valor_na_fonte": "Conta sobre a série do fechamento de 2024: 4,21 / 5,13 = 0,8207 e 3,95 / 4,21 = 0,9382. A mesma conta reproduz as taxas oficiais de 2024 (4,28 / 3,95 = 1,0835) e de 2025 (4,76 / 4,28 = 1,1121)",
+      "fonte": "https://hs-20108050.f.hubspotemail.net/hubfs/20108050/Neotrust%20Confi_Fechamento%20Black%20Friday%202024.pdf",
+      "ok": true
+    },
+    {
+      "valor_no_portal": "Meios de pagamento nos quatro dias: cartão de crédito 61,1% (2023) e 63,0% (2024); Pix 24,1% e 25,5%; boleto 10,7% e 7,3%; outros 4,0% e 4,2%",
+      "valor_na_fonte": "Fechamento Black Friday 2024, página 23: iguais",
+      "fonte": "https://hs-20108050.f.hubspotemail.net/hubfs/20108050/Neotrust%20Confi_Fechamento%20Black%20Friday%202024.pdf",
+      "ok": true
+    }
+  ],
+  "linhas": [
+    [2021, null, 5.13, null, null, 9.91],
+    [2022, -17.9, 4.21, null, null, 8.74],
+    [2023, -6.2, 3.95, null, null, 8.48],
+    [2024, 8.4, 4.28, 6.74, 634.4, 9.38],
+    [2025, 11.2, 4.76, 8.69, 553.6, 10.19],
+    [2026, 3.0, 5.45, 10.49, 519.79, null]
+  ]
+}

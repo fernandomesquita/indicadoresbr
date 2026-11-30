@@ -27,6 +27,15 @@ O que ficou aberto depois da conferência de 12/10/2026. As divergências numér
 | `processos-improbidade` | De 2023 em diante o CNJ só publica percentuais. Casos novos por assunto (DataJud) não coletados. Empresas punidas (CEIS e CNEP) ficaram fora: o cadastro é uma fotografia atual, sem as sanções vencidas, e não serve como série anual. | Série termina em 2022. |
 | `populacao-brasil` | Nota da tabela 1286 do Sidra (atrás de desafio do Cloudflare) para explicar por que ela difere da população residente de 1960 a 2000. O gráfico usa a residente. | Nenhum, só registro. |
 
+## Black Friday (indicadores criados em 30/11/2026)
+
+- **`black-friday-varejo` e `black-friday-setores`:** a Cielo ainda não divulgou o ICVA da sexta-feira de 2026 (27/11/2026 sobre 28/11/2025). Quando sair (blog da Cielo e `https://www.cielo.com.br/docs/inteligencia-de-dados/2026/`), incluir a linha de 2026 no primeiro e a coluna de 2026 no segundo, que passa a ter 2026 como série do gráfico.
+- **`black-friday-ecommerce`:** falta o total de quinta a domingo de 2026 (26 a 29/11). A Neotrust reviu a base de 2025 sem republicar a série (quatro dias: de R$ 10,19 bi para R$ 11,03 bi; tíquete da sexta: de R$ 553,60 para R$ 549,83). Por isso o gráfico usa a variação anual, e a coluna de faturamento traz o valor divulgado em cada fechamento. Se a empresa publicar a série refeita, trocar a coluna inteira. As variações de 2022 e 2023 são cálculo sobre a série do fechamento de 2024.
+- **`black-friday-varejo`:** os percentuais da sexta-feira de 2021 (Money Times) e de 2023 (Mercado&Consumo) vêm de reportagens que reproduzem a Cielo; a página da Cielo sobre 2023 hoje só traz o fim de semana (1,5%, 10,9% e 0,4%). As divulgações de 2022 e 2024 não dizem se o percentual é nominal.
+- **`black-friday-ecommerce`:** a apresentação da Neotrust de 2025 (`Resultados BF2025_Neotrust e Logan.pdf`) confirma a série diária de 2021 a 2025, mas está marcada como de uso restrito a clientes e não é citada no site. O total de quinta a domingo de 2025 vem da imprensa (R$ 10,19 bi); a apresentação arredonda para R$ 10,1 bi.
+- **`black-friday-pix`:** a base do SPI conta todo tipo de Pix, sem separar compras. O prazo do 13º salário e o calendário de pagamentos explicam parte dos picos de 2024 e 2025; o texto registra o calendário e não atribui causa.
+- **Compras com cartão:** não há série pública do valor pago com cartão no dia da Black Friday (a Abecs divulga por trimestre). O que existe está nos textos: a divisão por meio de pagamento da Neotrust (2023 e 2024) e o ICVA, que parte das vendas capturadas pela Cielo.
+
 ## Decisões de método já tomadas (12/10/2026)
 
 - **`partidos-servidor`:** 9 votações. O arcabouço fiscal de 2023 saiu (regra fiscal sem efeito direto sobre o servidor); o congelamento de 2020 entra uma vez (veto de agosto de 2020); a PEC 32 entra pela votação da comissão especial, declarada no texto. Siglas de fusão herdam o voto da antecessora com bancada; se as antecessoras votaram em lados diferentes, a votação sai da conta da sigla. A matriz partido x votação, com fonte por votação, está em `data/aux/partidos-servidor_matriz.json`.

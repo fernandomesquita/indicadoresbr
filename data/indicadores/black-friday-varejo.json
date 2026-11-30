@@ -1,0 +1,142 @@
+{
+  "id": "black-friday-varejo",
+  "categoria": "consumo",
+  "ordem": 30,
+  "visivel": true,
+  "titulo": "Black Friday nas lojas físicas e na internet",
+  "subtitulo": "Variação do faturamento do varejo na sexta-feira da Black Friday sobre a do ano anterior, no total, no comércio eletrônico e nas lojas físicas, em %, de 2021 a 2025",
+  "tipo": "barras",
+  "x": "Ano",
+  "series": [
+    "Varejo total",
+    "Comércio eletrônico",
+    "Lojas físicas"
+  ],
+  "rotulo": "",
+  "tendencia": false,
+  "barra": "",
+  "destaque": [],
+  "faixasGoverno": false,
+  "prefixo": "",
+  "sufixo": "%",
+  "casas": 1,
+  "ultimo": "Black Friday de 2025",
+  "fonte": {
+    "nome": "Cielo, Índice Cielo do Varejo Ampliado (ICVA)",
+    "url": "https://www.cielo.com.br/docs/inteligencia-de-dados/2025/Black_Friday_2025.pdf"
+  },
+  "fontes": [
+    {
+      "nome": "Cielo, Análise da Black Friday 2025, ICVA (29/11/2025)",
+      "url": "https://www.cielo.com.br/docs/inteligencia-de-dados/2025/Black_Friday_2025.pdf",
+      "o_que_sustenta": "Sexta-feira de 2025 (28/11/2025 sobre 29/11/2024): varejo total, comércio eletrônico e lojas físicas, em faturamento nominal."
+    },
+    {
+      "nome": "Cielo, Black Friday 2024 cresce 16,1% em meio a pagamento de 13º salário",
+      "url": "https://blog.cielo.com.br/indice-icva/black-friday-2024/",
+      "o_que_sustenta": "Sexta-feira de 2024 (29/11/2024 sobre 24/11/2023) e a explicação da empresa sobre o 13º salário."
+    },
+    {
+      "nome": "Mercado&Consumo, reportagem de 29/11/2023 com o ICVA da sexta-feira",
+      "url": "https://mercadoeconsumo.com.br/29/11/2023/black-friday/black-friday-2023-cresce-21-impulsionada-pelo-e-commerce/",
+      "o_que_sustenta": "Sexta-feira de 2023 (24/11/2023 sobre 25/11/2022): 2,1% no varejo, 14,1% no comércio eletrônico e 0,7% nas lojas físicas."
+    },
+    {
+      "nome": "Cielo, Varejo cresce 6,9% na Black Friday, segundo a Cielo (2022)",
+      "url": "https://blog.cielo.com.br/imprensa/varejo-cresce-69-na-black-friday-segundo-a-cielo/",
+      "o_que_sustenta": "Sexta-feira de 2022 e a explicação da empresa sobre a Copa do Mundo."
+    },
+    {
+      "nome": "Money Times, reportagem de 28/11/2021 com o ICVA da sexta-feira",
+      "url": "https://www.moneytimes.com.br/varejo-registra-alta-de-63-no-faturamento-nominal-na-black-friday-diz-cielo-icva/",
+      "o_que_sustenta": "Sexta-feira de 2021 (26/11/2021 sobre 27/11/2020): 6,3% no varejo, 15,3% no comércio eletrônico e 2% nas lojas físicas, em faturamento nominal."
+    },
+    {
+      "nome": "Cielo, Black Friday 2025: confira os resultados do Varejo (fim de semana)",
+      "url": "https://blog.cielo.com.br/indice-icva/black-friday-2025/",
+      "o_que_sustenta": "Fim de semana de 2025 e descrição de como o ICVA é calculado."
+    },
+    {
+      "nome": "E-Commerce Brasil, reportagem de 27/11/2026 com dados da Cielo",
+      "url": "https://www.ecommercebrasil.com.br/noticias/black-friday-tem-recorde-de-132-milhoes-de-transacoes-nas-primeiras-horas",
+      "o_que_sustenta": "13,2 milhões de transações da meia-noite ao meio-dia de 27/11/2026, alta de 6,4%."
+    },
+    {
+      "nome": "Forbes Brasil, reportagem de novembro de 2026 com dados da Abecs",
+      "url": "https://forbes.com.br/forbes-money/2026/11/transacoes-cartoes-12-trilhao-terceiro-trimestre/",
+      "o_que_sustenta": "A associação das empresas de cartões divulga o valor das compras com cartão por trimestre."
+    }
+  ],
+  "como_ler": "Cada grupo de barras é uma edição da Black Friday. As barras mostram quanto o faturamento do varejo na sexta-feira da data cresceu ou caiu em relação à sexta-feira da edição anterior: no varejo todo, no comércio eletrônico e nas lojas físicas. Os percentuais são do Índice Cielo do Varejo Ampliado (ICVA), em valores da época, sem descontar a inflação. A Cielo informa só a variação, sem o total em reais. A última coluna da tabela mostra os dois dias comparados em cada ano. As divulgações de 2022 e de 2024 não dizem se o percentual é nominal; as de 2021, 2023 e 2025 dizem que é. O resultado de 2026 ainda não tinha sido divulgado pela Cielo em 30/11/2026.",
+  "contexto": [
+    "O ICVA é calculado pela Cielo, empresa de maquininhas e de pagamentos pela internet, com as vendas dos lojistas que ela atende, em 18 setores. O índice parte das vendas capturadas pela empresa, na maior parte com cartões, e passa por modelos estatísticos que retiram o efeito da fatia de mercado da Cielo, para representar o consumo no varejo como um todo. Para as compras com cartão, a associação das empresas do setor (Abecs) divulga o total por trimestre, sem o recorte do dia. Por isso o ICVA é a medida disponível mais próxima do que passou pelas maquininhas na data.",
+    "A maior alta da série é a de 2024: 16,1%. Naquele ano, a Black Friday caiu em 29/11, último dia útil do mês, e a Cielo atribuiu parte do resultado ao pagamento da primeira parcela do 13º salário e de benefícios no mesmo dia. Em 2025, sobre essa base alta, o varejo total cresceu 1,9%, com alta de 16,1% no comércio eletrônico e queda de 1,9% nas lojas físicas. Em 2022, a empresa associou o resultado fraco de móveis e eletrodomésticos à antecipação de compras antes da Copa do Mundo, que começou em 20/11.",
+    "O comércio eletrônico cresceu mais que as lojas físicas em quatro das cinco edições; a exceção foi 2024. A Cielo também divulga o fim de semana da data: no de 2025, de 28 a 30/11, o varejo cresceu 0,8%, com alta de 9,0% no comércio eletrônico e queda de 1,4% nas lojas físicas. Na manhã da Black Friday de 2026, a empresa informou 13,2 milhões de transações processadas da meia-noite ao meio-dia, 6,4% a mais que no mesmo intervalo de 2025. Esse número conta operações, e o percentual de faturamento do dia ainda não tinha saído em 30/11/2026."
+  ],
+  "glossario": [
+    {
+      "termo": "ICVA",
+      "definicao": "Índice Cielo do Varejo Ampliado: mede a variação do faturamento do varejo com base nas vendas dos lojistas atendidos pela Cielo."
+    },
+    {
+      "termo": "Varejo ampliado",
+      "definicao": "O comércio varejista somado a serviços como turismo, transporte, bares e restaurantes."
+    },
+    {
+      "termo": "Valor nominal",
+      "definicao": "Valor em reais da época, sem descontar a inflação."
+    }
+  ],
+  "atualizacao": {
+    "periodicidade": "Anual (Cielo, nos dias seguintes à Black Friday)",
+    "onde_buscar": "https://blog.cielo.com.br/indice-icva/ e https://www.cielo.com.br/docs/inteligencia-de-dados/ (arquivo Black_Friday_<ano>.pdf na pasta do ano)",
+    "proxima": "Sexta-feira de 2026 (27/11/2026 sobre 28/11/2025), ainda sem data de divulgação",
+    "ultima_conferencia": "2026-11-30"
+  },
+  "colunas": [
+    "Ano",
+    "Varejo total",
+    "Comércio eletrônico",
+    "Lojas físicas",
+    "Dias comparados"
+  ],
+  "checagem": [
+    {
+      "valor_no_portal": "2025: 1,9% (varejo), 16,1% (comércio eletrônico), -1,9% (lojas físicas)",
+      "valor_na_fonte": "Análise da Black Friday 2025, página 2: iguais, em faturamento nominal, 28/nov/25 vs 29/nov/24",
+      "fonte": "https://www.cielo.com.br/docs/inteligencia-de-dados/2025/Black_Friday_2025.pdf",
+      "ok": true
+    },
+    {
+      "valor_no_portal": "2024: 16,1%, 8,9% e 17,1%",
+      "valor_na_fonte": "Blog da Cielo: iguais, 29/11/2024 ante 24/11/2023",
+      "fonte": "https://blog.cielo.com.br/indice-icva/black-friday-2024/",
+      "ok": true
+    },
+    {
+      "valor_no_portal": "2022: 6,9%, 21,1% e 5,4%",
+      "valor_na_fonte": "Sala de imprensa da Cielo: iguais, ante a mesma data do ano anterior",
+      "fonte": "https://blog.cielo.com.br/imprensa/varejo-cresce-69-na-black-friday-segundo-a-cielo/",
+      "ok": true
+    },
+    {
+      "valor_no_portal": "2023: 2,1%, 14,1% e 0,7%",
+      "valor_na_fonte": "Mercado&Consumo, que reproduz a divulgação da Cielo: iguais. A página da Cielo sobre 2023 hoje traz só o fim de semana (1,5%, 10,9% e 0,4%, de 24 a 26/11)",
+      "fonte": "https://mercadoeconsumo.com.br/29/11/2023/black-friday/black-friday-2023-cresce-21-impulsionada-pelo-e-commerce/",
+      "ok": true
+    },
+    {
+      "valor_no_portal": "2021: 6,3%, 15,3% e 2,0%",
+      "valor_na_fonte": "Money Times, com o ICVA: iguais. A Cielo confirma os 6,3% da sexta-feira em https://blog.cielo.com.br/indice-icva/icva-black-friday-2021/",
+      "fonte": "https://www.moneytimes.com.br/varejo-registra-alta-de-63-no-faturamento-nominal-na-black-friday-diz-cielo-icva/",
+      "ok": true
+    }
+  ],
+  "linhas": [
+    [2021, 6.3, 15.3, 2.0, "26/11/2021 e 27/11/2020"],
+    [2022, 6.9, 21.1, 5.4, "25/11/2022 e 26/11/2021"],
+    [2023, 2.1, 14.1, 0.7, "24/11/2023 e 25/11/2022"],
+    [2024, 16.1, 8.9, 17.1, "29/11/2024 e 24/11/2023"],
+    [2025, 1.9, 16.1, -1.9, "28/11/2025 e 29/11/2024"]
+  ]
+}
