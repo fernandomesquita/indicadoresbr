@@ -74,7 +74,7 @@
     "periodicidade": "Diária (Banco Central); o indicador é atualizado a cada Black Friday",
     "onde_buscar": "https://olinda.bcb.gov.br/olinda/servico/SPI/versao/v1/odata/PixLiquidadosAtual?$format=json&$orderby=Data%20desc&$top=40",
     "proxima": "Black Friday de 2027 (26/11/2027)",
-    "ultima_conferencia": "2026-11-30"
+    "ultima_conferencia": "2026-12-07"
   },
   "colunas": [
     "Ano",
@@ -93,7 +93,7 @@
     },
     {
       "valor_no_portal": "27/11/2026: 276,5 milhões de transações e R$ 153,8 bilhões",
-      "valor_na_fonte": "API do SPI, consulta de 30/11/2026: 276.503.886 transações e R$ 153.756.008,65 mil",
+      "valor_na_fonte": "API do SPI, consultas de 30/11/2026 e de 07/12/2026: 276.503.886 transações e R$ 153.756.008,65 mil",
       "fonte": "https://olinda.bcb.gov.br/olinda/servico/SPI/versao/v1/odata/PixLiquidadosAtual?$format=json&$orderby=Data%20desc&$top=40",
       "ok": true
     },

@@ -4,11 +4,11 @@
   "ordem": 32,
   "visivel": true,
   "titulo": "Que tipo de comércio vende mais na Black Friday",
-  "subtitulo": "Variação do faturamento na sexta-feira da Black Friday de 2025 sobre a de 2024, por setor do varejo, em %",
+  "subtitulo": "Variação do faturamento na sexta-feira da Black Friday de 2026 sobre a de 2025, por setor do varejo, em %",
   "tipo": "barras",
   "x": "Setor",
   "series": [
-    "2025 (%)"
+    "2026 (%)"
   ],
   "rotulo": "",
   "tendencia": false,
@@ -20,12 +20,17 @@
   "prefixo": "",
   "sufixo": "%",
   "casas": 1,
-  "ultimo": "Black Friday de 2025",
+  "ultimo": "Black Friday de 2026",
   "fonte": {
     "nome": "Cielo, Índice Cielo do Varejo Ampliado (ICVA)",
-    "url": "https://www.cielo.com.br/docs/inteligencia-de-dados/2025/Black_Friday_2025.pdf"
+    "url": "https://blog.cielo.com.br/vender/black-friday-vendas-crescem/"
   },
   "fontes": [
+    {
+      "nome": "Cielo, Vendas na Black Friday crescem 2,6% (nota de 30/11/2026)",
+      "url": "https://blog.cielo.com.br/vender/black-friday-vendas-crescem/",
+      "o_que_sustenta": "Variação por setor em 27/11/2026 sobre 28/11/2025, em faturamento nominal (gráfico da nota), alta de 29,2% nos serviços e explicação sobre o calendário do 13º salário."
+    },
     {
       "nome": "Cielo, Análise da Black Friday 2025, ICVA (29/11/2025)",
       "url": "https://www.cielo.com.br/docs/inteligencia-de-dados/2025/Black_Friday_2025.pdf",
@@ -45,13 +50,18 @@
       "nome": "Cielo, Varejo cresce 6,9% na Black Friday, segundo a Cielo (2022)",
       "url": "https://blog.cielo.com.br/imprensa/varejo-cresce-69-na-black-friday-segundo-a-cielo/",
       "o_que_sustenta": "Setores divulgados em 2022 e a explicação da empresa sobre a Copa do Mundo."
+    },
+    {
+      "nome": "E-Commerce Brasil, reportagem de 02/12/2026 sobre o ICVA da Cyber Monday",
+      "url": "https://www.ecommercebrasil.com.br/noticias/cyber-monday-2026-varejo-ecommerce-icva",
+      "o_que_sustenta": "Queda de 7,6% de móveis, eletrodomésticos e lojas de departamento na Black Friday de 2026, valor igual ao do gráfico da Cielo."
     }
   ],
-  "como_ler": "Cada barra é quanto o faturamento de um setor do varejo na sexta-feira da Black Friday de 2025 (28/11) cresceu ou caiu em relação à sexta-feira da edição de 2024 (29/11), em valores da época, sem descontar a inflação. A barra em destaque é o varejo total. A tabela traz também as edições de 2022, 2023 e 2024; a Cielo só divulgou alguns setores em cada ano, e as células sem dado aparecem como s/d. Os nomes mudaram um pouco entre as divulgações: em 2022 e em 2024 a Cielo fala em Vestuário, em 2024 em Alimentação e em 2023 em Móveis e Depto; a tabela usa os nomes de 2025, abreviados (Supermercados inclui os hipermercados; Móveis, eletro e departamento reúne móveis, eletrodomésticos e lojas de departamento). Em cosméticos, a Cielo registra -0,0% em 2025, uma queda menor que 0,05%.",
+  "como_ler": "Cada barra é quanto o faturamento de um setor do varejo na sexta-feira da Black Friday de 2026 (27/11) cresceu ou caiu em relação à sexta-feira da edição de 2025 (28/11), em valores da época, sem descontar a inflação. A barra em destaque é o varejo total. A tabela traz também as edições de 2022 a 2025; a Cielo só divulgou alguns setores em cada ano, e as células sem dado aparecem como s/d. Vestuário e recreação e lazer ficaram fora da divulgação de 2026, e estética e cabeleireiros só aparece nela. Em 2026, o texto da nota da Cielo dá -6,1% para supermercados e -6,9% para móveis, eletrodomésticos e lojas de departamento, e o gráfico da mesma nota dá -6,9% e -7,6%. A tabela usa o gráfico, que traz todos os setores; os -7,6% de móveis aparecem também na reportagem do E-Commerce Brasil sobre o balanço da Cielo para a Cyber Monday. Os nomes mudaram um pouco entre as divulgações: em 2022 e em 2024 a Cielo fala em Vestuário, em 2024 em Alimentação e em 2023 em Móveis e Depto; a tabela usa os nomes de 2025, abreviados (Supermercados inclui os hipermercados; Móveis, eletro e departamento reúne móveis, eletrodomésticos e lojas de departamento). Em cosméticos, a Cielo registra -0,0% em 2025, uma queda menor que 0,05%.",
   "contexto": [
     "A Cielo divide o varejo em setores pelo tipo de estabelecimento que vende: supermercado, farmácia, loja de roupa, agência de viagem, bar e restaurante. O percentual compara o faturamento do setor na sexta-feira da Black Friday com o da sexta-feira da edição anterior e vem do Índice Cielo do Varejo Ampliado (ICVA).",
-    "Em 2025, só dois setores cresceram: turismo e transporte (18,6%) e drogarias e farmácias (6,1%). Móveis, eletrodomésticos e lojas de departamento, o setor dos produtos mais associados à data, caiu 5,3%. No agrupamento da Cielo, os serviços cresceram 10,8%, os bens não duráveis ficaram em 0,2% e os bens duráveis e semiduráveis caíram 3,2%. Só no comércio eletrônico, os três grupos cresceram: 19,4%, 10,6% e 6,2%.",
-    "A edição de 2024 teve a maior alta da tabela, a de supermercados (26,2%), e a maior alta do varejo total (16,1%). A Black Friday daquele ano caiu no último dia útil do mês, e a Cielo atribuiu parte do resultado ao pagamento da primeira parcela do 13º salário no mesmo dia. Móveis, eletrodomésticos e lojas de departamento caíram em duas das quatro edições, 2022 e 2025. Em 2022, a empresa associou a queda à compra antecipada de televisores para a Copa do Mundo."
+    "Em 2026, só dois setores cresceram: turismo e transporte (44,9%) e cosméticos e higiene pessoal (7,4%). Bares e restaurantes tiveram a maior queda (11,9%), e móveis, eletrodomésticos e lojas de departamento, o setor dos produtos mais associados à data, caíram 7,6%. No agrupamento da Cielo, os serviços cresceram 29,2%, e os bens não duráveis e os bens duráveis e semiduráveis recuaram. A empresa citou o calendário: em 2025, o último dia útil de novembro coincidiu com a Black Friday; em 2026, caiu na segunda-feira 30/11, e o 13º salário foi depositado depois da data. Em 2025, tinham crescido turismo e transporte (18,6%) e drogarias e farmácias (6,1%).",
+    "A edição de 2024 teve a maior alta da tabela, a de supermercados (26,2%), e a maior alta do varejo total (16,1%). A Black Friday daquele ano caiu no último dia útil do mês, e a Cielo atribuiu parte do resultado ao pagamento da primeira parcela do 13º salário no mesmo dia. Móveis, eletrodomésticos e lojas de departamento caíram em três das cinco edições: 2022, 2025 e 2026. Em 2022, a empresa associou a queda à compra antecipada de televisores para a Copa do Mundo."
   ],
   "glossario": [
     {
@@ -70,17 +80,24 @@
   "atualizacao": {
     "periodicidade": "Anual (Cielo, nos dias seguintes à Black Friday)",
     "onde_buscar": "https://blog.cielo.com.br/indice-icva/ e https://www.cielo.com.br/docs/inteligencia-de-dados/ (arquivo Black_Friday_<ano>.pdf na pasta do ano)",
-    "proxima": "Sexta-feira de 2026 (27/11/2026 sobre 28/11/2025), ainda sem data de divulgação",
-    "ultima_conferencia": "2026-11-30"
+    "proxima": "Black Friday de 2027 (26/11/2027), nos dias seguintes",
+    "ultima_conferencia": "2026-12-07"
   },
   "colunas": [
     "Setor",
     "2022 (%)",
     "2023 (%)",
     "2024 (%)",
-    "2025 (%)"
+    "2025 (%)",
+    "2026 (%)"
   ],
   "checagem": [
+    {
+      "valor_no_portal": "2026: turismo e transporte 44,9%; cosméticos e higiene 7,4%; drogarias -1,2%; alimentício especializado -2,2%; estética e cabeleireiros -6,1%; supermercados -6,9%; móveis, eletro e departamento -7,6%; bares e restaurantes -11,9%; demais -3,9%",
+      "valor_na_fonte": "Nota da Cielo de 30/11/2026, gráfico por setor da sexta-feira: iguais. O texto da mesma nota dá -6,1% para supermercados e -6,9% para móveis; a reportagem do E-Commerce Brasil de 02/12/2026 repete os -7,6% de móveis do gráfico",
+      "fonte": "https://blog.cielo.com.br/vender/black-friday-vendas-crescem/",
+      "ok": true
+    },
     {
       "valor_no_portal": "2025: turismo e transporte 18,6%; drogarias 6,1%; cosméticos 0,0%; supermercados -0,1%; bares e restaurantes -2,7%; recreação e lazer -3,7%; vestuário e artigos esportivos -3,8%; móveis, eletro e departamento -5,3%; alimentício especializado -5,5%; demais -0,3%",
       "valor_na_fonte": "Análise da Black Friday 2025, página 5: iguais (cosméticos aparece como -0,0%)",
@@ -107,16 +124,17 @@
     }
   ],
   "linhas": [
-    ["Varejo total", 6.9, 2.1, 16.1, 1.9],
-    ["Turismo e transporte", 25.1, 15.2, null, 18.6],
-    ["Drogarias e farmácias", 25.9, null, 21.7, 6.1],
-    ["Cosméticos e higiene", 22.2, 18.8, null, 0.0],
-    ["Supermercados", 11.7, null, 26.2, -0.1],
-    ["Bares e restaurantes", 18.6, null, 17.0, -2.7],
-    ["Recreação e lazer", null, null, null, -3.7],
-    ["Vestuário e esporte", 11.8, null, 18.2, -3.8],
-    ["Móveis, eletro e departamento", -3.6, 11.0, 7.9, -5.3],
-    ["Alimentício especializado", 10.3, null, null, -5.5],
-    ["Demais setores", null, null, null, -0.3]
+    ["Varejo total", 6.9, 2.1, 16.1, 1.9, 2.6],
+    ["Turismo e transporte", 25.1, 15.2, null, 18.6, 44.9],
+    ["Cosméticos e higiene", 22.2, 18.8, null, 0.0, 7.4],
+    ["Drogarias e farmácias", 25.9, null, 21.7, 6.1, -1.2],
+    ["Alimentício especializado", 10.3, null, null, -5.5, -2.2],
+    ["Estética e cabeleireiros", null, null, null, null, -6.1],
+    ["Supermercados", 11.7, null, 26.2, -0.1, -6.9],
+    ["Móveis, eletro e departamento", -3.6, 11.0, 7.9, -5.3, -7.6],
+    ["Bares e restaurantes", 18.6, null, 17.0, -2.7, -11.9],
+    ["Demais setores", null, null, null, -0.3, -3.9],
+    ["Recreação e lazer", null, null, null, -3.7, null],
+    ["Vestuário e esporte", 11.8, null, 18.2, -3.8, null]
   ]
 }
